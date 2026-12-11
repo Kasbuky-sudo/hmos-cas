@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "device_codename": "cas",
+  "status": "reference-only",
+  "reproduced_from_public_inputs": false,
+  "required_inputs": {
+    "harmonyos_full_package": {
+      "sha256": null,
+      "historical_version_reference": "LMR-LGRP1-CHN 207.0.0.111(SP12)",
+      "bound_to_desktop_reference": false
+    },
+    "cas_initial_firmware": {
+      "version": null,
+      "sha256": null
+    },
+    "frozen_kernel_build": {
+      "source_revision": null,
+      "config_sha256": null,
+      "toolchain_version": null,
+      "recorded_kernel_sha256": "a1ca5c55561d2c0ea5b8582ecde3e0794b1953b6ddcd670e7a2311f049ac9fc2"
+    }
+  },
+  "boot_references": {
+    "v169": {
+      "recorded_dtb_sha256": "d15f0b3c97b482f6af1a27394ab46b3663c43400953a159e9850fe2da683782d",
+      "user_reported_desktop_reached": true,
+      "initial_desktop_render": "only after user interaction"
+    },
+    "v215": {
+      "recorded_dtb_sha256": "fec5522c3159fa612e61db1102913938a87a52a661c2919ead9ecb4481355eb2",
+      "host_packaging_gate": "PASS",
+      "physical_desktop_verified": false,
+      "requires_prior_packaged_boot": true
+    }
+  }
+}

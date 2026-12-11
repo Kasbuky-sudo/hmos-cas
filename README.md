@@ -6,6 +6,7 @@
 
 - [`kernel/`](kernel/SOURCE_SNAPSHOT.md)：**cas 4.19.325 适配源码快照**。基于 LineageOS `lineage-24.0` 提交 `6b34d24765327d746074c8e53b5ad0d24a51acc7`，含 cas 配置、设备树和六份适配文件。不是 v215 对应源码，不声称能重建 v215。
 - [`adaptation/`](adaptation/README.md)：Wi‑Fi 启动公共逻辑、USB/MTP 字符设备接口实验、Turnip/OHOS 图形集成源码、诊断工具和输入法修复说明。
+- [`repro/cas/`](repro/cas/README.md)：开机输入参考、SHA-256 和 boot v2 只读核验工具。它可以检查已有文件，不是从原包一键组包的配方。
 
 ## 验证范围
 
@@ -19,6 +20,6 @@
 
 华为应用中仍不可用的功能与 TEE 有关，不属于 Wi‑Fi 或应用联网故障。
 
-内核构建、主机用例和真机测试本快照均未重新运行。电池 HDI、蓝牙和 QRTR 不在本批次。
+原源码快照的内核构建、适配主机用例和真机测试未重新运行。新增的开机输入核验工具通过了合成样本测试；这不等于原包组包或真机启动通过。电池 HDI、蓝牙和 QRTR 不在本批次。
 
 来源和许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，逐文件来源与摘要见 [FILES.tsv](FILES.tsv)。

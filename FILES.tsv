@@ -1,7 +1,7 @@
 path	origin	license_marker_or_notice	sha256
 FILES.tsv	hmos-cas project exact file index	MIT	-
-README.md	hmos-cas project	MIT	fd658af6cdedef7f151d7c10b734bd590ddb21ab737552b0bd1efb6e97163fad
-THIRD_PARTY_NOTICES.md	hmos-cas project	MIT	b13dc0952d8f1cc24b718eb91f9b830ce60faf9da408de3dc1c9527734cdc3b1
+README.md	hmos-cas project	MIT	4075618add8b0e7aebe89854a21b58085fc88db230032f7f5c1892db17eedf4f
+THIRD_PARTY_NOTICES.md	hmos-cas project	MIT	3333f9d7f116a3d84b910d1ed5ca1917344247e6bc95d31a26d70d885d72a074
 adaptation/LICENSE-MIT	hmos-cas project	MIT license text	721e1362373804c2b42d7349665902c5344dd4f0d4fa00740aeed15cf47e1461
 adaptation/README.md	hmos-cas project	MIT	79500c4659bc13e10bcf01c6b2b73bade50685b855c22eb3886c2a26ae7e4019
 adaptation/diagnostics/summarize_import_trace_v158.py	rewrite of stage4-case-repair/tools/summarize_import_trace_v158.py	MIT	e030f97fafe0d07c924a8d5b061af615e6bf2fae219439de014c9ab7f5abf9c8
@@ -74860,3 +74860,7 @@ kernel/virt/kvm/vfio.h	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	GPL-2.
 kernel/virt/lib/Kconfig	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	no SPDX found; original file and upstream notices apply	64cb3420bffca281cb92aa0b08bb54c74687eeb4259c7d372fcc97c9bc4e0b14
 kernel/virt/lib/Makefile	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	no SPDX found; original file and upstream notices apply	64881c1809ddca66b696341ff1596e2cd2c60b4310ef4dc9942b7aee279838ab
 kernel/virt/lib/irqbypass.c	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	GPL-family text; see original notice	5d4a873c008531d94236189ce06031241cffa0e77c3db9452a8eb1ce421d43c1
+repro/cas/README.md	project boot input notes	MIT	765f524ec3aa3e659a015aa242e1d74a3eccaf44f42ef44694dea13482286b8a
+repro/cas/inputs.status.json	project boot reference metadata	MIT	6e86c64c539a7173b565979529c6927b1851b7602e78603999ff24bb2cb75103
+repro/cas/inspect_inputs.py	project read-only input inspector	MIT	19b30780532c917ed4306a9b5d21abf384b9d70d8dab787dff10dbe6946a4cb2
+repro/cas/test_inspect_inputs.py	project synthetic inspector tests	MIT	acf17ea0efa24a1e5ad45599297b42884cad485b06ba2b08dd66350129f21252
