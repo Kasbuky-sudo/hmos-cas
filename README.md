@@ -1,0 +1,24 @@
+# HarmonyOS on cas
+
+小米 10 至尊纪念版（Mi 10 Ultra，代号 `cas`，SM8250）的内核适配源码与主机实验。当前先发布项目说明，文中的源码目录和文件清单在源码上传后可用。不发布可刷写镜像。
+
+## 源码
+
+- [`kernel/`](kernel/SOURCE_SNAPSHOT.md)：**cas 4.19.325 适配源码快照**。基于 LineageOS `lineage-24.0` 提交 `6b34d24765327d746074c8e53b5ad0d24a51acc7`，含 cas 配置、设备树和六份适配文件。不是 v215 对应源码，不声称能重建 v215。
+- [`adaptation/`](adaptation/README.md)：Wi‑Fi 启动公共逻辑、USB/MTP 字符设备接口实验、Turnip/OHOS 图形集成源码、诊断工具和输入法修复说明。
+
+## 验证范围
+
+| 功能 | 原项目记录 | 本快照 |
+| --- | --- | --- |
+| Wi‑Fi | cas 真机上的 Wi‑Fi 和应用联网均正常，华为应用能打开 | 提取为不绑定硬件的启动流程，提供合成主机测试，未重跑 |
+| USB/MTP | 原实现的主机测试 22/22；真机 MTP 未验证 | 包含 mock 主机用例，未重跑；不含 HDI |
+| Turnip/OHOS | 原工作区有图形集成实验 | 集成源码和参数化交叉编译示例，未验证整机或完整集成构建 |
+| 诊断工具 | 面向图形导入与资源生命周期 | 仅带合成 JSON Lines 输入，未重跑 |
+| 输入法 | 原项目在 cas 真机验收 | [修复说明](adaptation/docs/input-method.md)，不带 donor 配置 |
+
+华为应用中仍不可用的功能与 TEE 有关，不属于 Wi‑Fi 或应用联网故障。
+
+内核构建、主机用例和真机测试本快照均未重新运行。电池 HDI、蓝牙和 QRTR 不在本批次。
+
+来源和许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，逐文件来源与摘要见 [FILES.tsv](FILES.tsv)。
