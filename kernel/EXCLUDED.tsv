@@ -1,0 +1,47 @@
+upstream_path	reason
+Documentation/logo.gif	non-text blob
+arch/powerpc/sysdev/micropatch.c	dense hex table in firmware or microcode source
+certs/verity.x509.pem	certificate or key material
+drivers/fmc/fmc-fakedev.c	dense hex table in firmware or microcode source
+drivers/input/touchscreen/fts_521/fts_fw.h	opaque embedded hardware data table
+drivers/input/touchscreen/fts_spi/fts_fw.h	opaque embedded hardware data table
+drivers/net/wireless/atmel/atmel.c	dense hex table in firmware or microcode source
+drivers/net/wireless/realtek/rtlwifi/rtl8821ae/fw.c	dense hex table in firmware or microcode source
+drivers/power/supply/maxim/max28200.c	dense hex table in firmware or microcode source
+drivers/power/supply/renesas/idtp9415_cas.h	dense hex table in firmware or microcode source
+drivers/power/supply/renesas/idtp9415_cas_fw.h	embedded firmware source data
+drivers/power/supply/renesas/idtp9415_fw.h	embedded firmware source data
+drivers/power/supply/renesas/idtp9418.h	dense hex table in firmware or microcode source
+drivers/scsi/qla2xxx/qla_tmpl.c	dense hex table in firmware or microcode source
+firmware/Himax_firmware.bin.ihex	payload or build product suffix
+firmware/focaltech_ts_fw.bin.ihex	payload or build product suffix
+firmware/goodix_gt9886_cfg_J2.bin.ihex	payload or build product suffix
+firmware/goodix_gt9886_cfg_f11.bin.ihex	payload or build product suffix
+firmware/goodix_gt9886_fw_J2.bin.ihex	payload or build product suffix
+firmware/goodix_gt9886_fw_f11.bin.ihex	payload or build product suffix
+firmware/ndt_fw.bin.ihex	payload or build product suffix
+firmware/novatek_nt36523_k81_fw01.bin.ihex	payload or build product suffix
+firmware/novatek_nt36523_k81_mp01.bin.ihex	payload or build product suffix
+firmware/novatek_nt36523_k81a_fw01.bin.ihex	payload or build product suffix
+firmware/novatek_nt36523_k81a_fw02.bin.ihex	payload or build product suffix
+firmware/novatek_nt36523_k81a_mp01.bin.ihex	payload or build product suffix
+firmware/novatek_nt36523_k81a_mp02.bin.ihex	payload or build product suffix
+firmware/novatek_nt36675_j3s_fw01.bin.ihex	payload or build product suffix
+firmware/novatek_nt36675_j3s_mp01.bin.ihex	payload or build product suffix
+firmware/novatek_ts_fw.bin.ihex	payload or build product suffix
+firmware/novatek_ts_fw_k81.bin.ihex	payload or build product suffix
+firmware/novatek_ts_mp.bin.ihex	payload or build product suffix
+firmware/novatek_ts_mp_k81.bin.ihex	payload or build product suffix
+firmware/st_fts_j1.ftb.ihex	payload or build product suffix
+firmware/st_fts_j1s.ftb.ihex	payload or build product suffix
+firmware/st_fts_j1t.ftb.ihex	payload or build product suffix
+firmware/st_fts_j2.ftb.ihex	payload or build product suffix
+firmware/st_fts_j2_1.ftb.ihex	payload or build product suffix
+firmware/st_fts_j2_2.ftb.ihex	payload or build product suffix
+firmware/st_fts_j2_3.ftb.ihex	payload or build product suffix
+firmware/st_fts_j2s.ftb.ihex	payload or build product suffix
+firmware/st_fts_j2s_default.ftb.ihex	payload or build product suffix
+firmware/st_fts_l10a.ftb.ihex	payload or build product suffix
+firmware/st_fts_l3a.ftb.ihex	payload or build product suffix
+net/wireless/certs/sforshee.hex	certificate or generated initramfs input
+net/wireless/certs/wens.hex	certificate or generated initramfs input
