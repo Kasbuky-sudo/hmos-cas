@@ -1,0 +1,8 @@
+{"stage":"backend_in","thread":"example-worker"}
+{"stage":"backend_valid","thread":"example-worker","ok":true}
+{"stage":"create","thread":"example-worker","ok":true}
+{"stage":"bind","thread":"example-worker","result":-1}
+{"stage":"build_result","resource":"example-image","generation":1,"ok":true}
+{"stage":"resource_owner_release","resource":"example-image","generation":1}
+{"stage":"delete_post","resource":"example-image","generation":1,"refs":0}
+{"stage":"build_result","resource":"example-image","generation":2,"ok":true}
