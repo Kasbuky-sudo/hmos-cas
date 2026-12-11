@@ -1,0 +1,14 @@
+{
+  "header_version": 2,
+  "page_size": 4096,
+  "base": null,
+  "kernel_offset": null,
+  "ramdisk_offset": null,
+  "tags_offset": null,
+  "dtb_offset": null,
+  "board": null,
+  "cmdline": null,
+  "os_version": null,
+  "os_patch_level": null,
+  "sha256": {"kernel": null, "ramdisk": null, "dtb": null}
+}

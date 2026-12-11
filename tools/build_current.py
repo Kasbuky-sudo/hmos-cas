@@ -7,16 +7,28 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import runpy
 import shutil
 import struct
 import subprocess
 import sys
+import zlib
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGETS = {
     'cas-init-overlay': 'generate hmos/overrides/init.cfg from a matching local config',
     'wlan-runtime': 'build the static AArch64 OHOS WLAN startup helper',
     'mtp-host': 'build the host MTP contract executable',
+    'cas-boot': 'assemble a local Android boot v2 image from explicit inputs',
+    'wifi-host-overlay': 'generate the selected cas Wi-Fi host init overlay',
+    'refresh-probe': 'cross-build the AArch64 refresh-rate probe',
+    'qrtr-ns': 'build the static upstream QRTR nameservice for OHOS',
+}
+EXTRA_TARGETS = {
+    'cas-boot': ('cas_boot.py', 'build_boot'),
+    'wifi-host-overlay': ('cas_wifi_hosts.py', 'build_wifi_hosts'),
+    'refresh-probe': ('cas_components.py', 'build_refresh'),
+    'qrtr-ns': ('cas_components.py', 'build_qrtr'),
 }
 WLAN_FIELDS = {
     'base_sha256': 'WL_BASE_SHA', 'kernel_sha256': 'WL_KERNEL_SHA',
@@ -240,6 +252,13 @@ def main(argv=None):
     parser.add_argument('--resource-version', default='15.0.4')
     parser.add_argument('--cxx', default='c++')
     parser.add_argument('--run-mtp-tests', action='store_true')
+    parser.add_argument('--clangxx', default='clang++')
+    parser.add_argument('--boot-base-init-sha256')
+    for name in ('mkbootimg', 'boot-layout', 'boot-kernel', 'boot-ramdisk', 'boot-dtb', 'boot-overlay',
+                 'wifi-lock', 'wifi-hosts-cfg', 'wifi-legacy-hal', 'wifi-hcb', 'wifi-system-root',
+                 'wifi-vendor-root', 'refresh-cpp-config', 'refresh-typed', 'refresh-cutils',
+                 'refresh-donor-libs'):
+        parser.add_argument('--'+name, type=Path)
     args = parser.parse_args(argv)
     if args.list:
         for name, detail in TARGETS.items():
@@ -255,13 +274,16 @@ def main(argv=None):
         out_root.mkdir(parents=True, exist_ok=True)
         for target in args.targets:
             out = out_root/target
+            if target in EXTRA_TARGETS:
+                module, name = EXTRA_TARGETS[target]
+                builders[target] = runpy.run_path(str(ROOT/'tools'/module))[name]
             files, metadata = builders[target](args, out)
             report = {'target': target, 'outputs': [{'path': p.relative_to(out).as_posix(),
                        'sha256': hashlib.sha256(p.read_bytes()).hexdigest()} for p in files], **metadata}
             write_new(out/'build-report.json', json_bytes(report))
             for output in report['outputs']:
                 print(f'{target}: {output["path"]} {output["sha256"]}')
-    except (BuildError, OSError, UnicodeError, json.JSONDecodeError, subprocess.CalledProcessError) as error:
+    except (ValueError, OSError, EOFError, zlib.error, subprocess.CalledProcessError) as error:
         print(f'build failed: {error}', file=sys.stderr)
         return 1
     return 0

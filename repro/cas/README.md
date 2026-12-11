@@ -1,6 +1,6 @@
 # cas 开机输入核验
 
-这里可以核验自备文件的 SHA-256 和 cas Android boot v2 的结构。它不是从原包一键组包或刷机的配方；目前还没有从公开列出的输入重建可启动产物。
+这里可以核验自备文件的 SHA-256 和 cas Android boot v2 的结构。如果已经有匹配的内核、DTB、ramdisk 和布局，可用 [本地 `cas-boot` 组装目标](../../docs/BUILDING.md#离线启动组装cas-boot)。目前还没有从鸿蒙整包重建并在 cas 上确认启动的配方。
 
 ## 已知参考
 

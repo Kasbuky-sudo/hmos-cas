@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "base_init": null,
+    "hdf_devhost_cfg": null,
+    "hdf_default_hcb": null,
+    "wifi_hal_cfg": null,
+    "hdf_devhost": null
+  }
+}

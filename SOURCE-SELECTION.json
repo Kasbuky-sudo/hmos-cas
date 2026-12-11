@@ -31,8 +31,46 @@
       "selection": "Reuse the published host build sources without importing the HDI adapter.",
       "host_tests": {"passed": 22, "total": 22, "device_access": false},
       "published_tree_device_verified": false
+    },
+    {
+      "target": "cas-boot",
+      "files": ["tools/cas_boot.py", "profiles/cas-boot.example.json"],
+      "source": "Android boot v2 format, local AOSP mkbootimg and the observed cas ramdisk override path",
+      "checks": ["identical repeated synthetic builds", "kernel and DTB hashes unchanged", "exact init.cfg change and all other synthetic archive entries unchanged", "wrong existing init digest rejected"],
+      "published_tree_device_verified": false
+    },
+    {
+      "target": "wifi-host-overlay",
+      "files": ["tools/cas_wifi_hosts.py", "profiles/cas-wifi-hosts.example.json"],
+      "source": "cas v173-style host/init contract and original HCB ordering expectations",
+      "checks": ["synthetic 33-service baseline generated the two expected hosts and only the intended job changes", "HCB unchanged", "refused a still-installed legacy HAL"],
+      "published_tree_device_verified": false
+    },
+    {
+      "target": "refresh-probe",
+      "files": ["compat/display/native_refresh_probe_cas.cpp", "tools/cas_components.py"],
+      "source": "project typed cas refresh-rate probe; source matches the previous cross-build copy",
+      "checks": ["linked with local OHOS SDK and donor libraries", "AArch64 PIE without RPATH", "not run on a device"],
+      "published_tree_device_verified": false
+    },
+    {
+      "target": "qrtr-ns",
+      "files": ["compat/qrtr/", "tools/cas_components.py"],
+      "source": "locally retained linux-msm/qrtr at b51ffaf22707b6000ecfb894c5b750f3bb7843b2 with an OHOS socket header shim",
+      "checks": ["static AArch64 executable built", "unchanged upstream source bytes and license", "not attached to cas startup or launched"],
+      "published_tree_device_verified": false
+    },
+    {
+      "target": "host-tools",
+      "files": ["output/host_tools.py", "tools/test_local_workflows.py"],
+      "source": "new local-file implementations with no active serial protocol or device writes",
+      "checks": ["bounded stdin capture", "byte-for-byte backup and restore", "checksum mismatch rejected before exposing an output directory"]
     }
   ],
+  "not_selected": {
+    "battery_v183": "Missing a source-to-build match for the packaged publisher and clearance for all adaptation inputs.",
+    "bluetooth": "Incomplete standalone backend and unresolved provenance of the device-specific implementation."
+  },
   "complete_boot_reproduced": false,
   "contains_firmware_or_images": false
 }

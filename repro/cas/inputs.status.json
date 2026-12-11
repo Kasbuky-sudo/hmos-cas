@@ -20,6 +20,28 @@
       "recorded_kernel_sha256": "a1ca5c55561d2c0ea5b8582ecde3e0794b1953b6ddcd670e7a2311f049ac9fc2"
     }
   },
+  "historical_packages": {
+    "hyperos1_reference": {
+      "version": "OS1.0.4.0.TJJCNXM",
+      "filename": "miui_CAS_OS1.0.4.0.TJJCNXM_40f432b58e_13.0.zip",
+      "bytes": 4512981686,
+      "sha256": "01af102432d05dfa4bb6989aadc5e8dc831f168222fc083c82975182e5ec0f34",
+      "verification": "Recomputed from the available local reference ZIP; matches the historical checksum.",
+      "bound_to_desktop_reference": false
+    },
+    "older_cas_port_donor": {
+      "filename": "update_full_base.zip",
+      "bytes": 15397490583,
+      "sha256": "503d967041f05861c25fd02874db33ad4f60198d20cabc9d397c797c69b36c3f",
+      "verification": "Historical cas-port provenance record, not recomputed for this selection.",
+      "bound_to_desktop_reference": false
+    },
+    "hyperos2_recovery_reference": {
+      "version": "OS2.0.201.6",
+      "sha256": null,
+      "verification": "Recovery directory records only; no exact matching original ZIP digest."
+    }
+  },
   "boot_references": {
     "v169": {
       "recorded_dtb_sha256": "d15f0b3c97b482f6af1a27394ab46b3663c43400953a159e9850fe2da683782d",
