@@ -1,0 +1,18 @@
+{
+  "base_sha256": null,
+  "kernel_sha256": null,
+  "config_sha256": null,
+  "manifest_sha256": null,
+  "config_bytes": null,
+  "firmware_entries": null,
+  "firmware_root": null,
+  "firmware_subdir": null,
+  "config_primary": null,
+  "config_alias": null,
+  "control_node": null,
+  "control_device_attribute": null,
+  "fs_ready_attribute": null,
+  "manifest_path": null,
+  "attempt_marker": null,
+  "interface_path": null
+}

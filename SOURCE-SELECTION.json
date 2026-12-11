@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "kind": "selected-current-component-sources",
+  "device": "cas",
+  "reference_for_release_layout": {
+    "repo": "AnyHarmonyOSNext/anyhmos_xiaomi_sheng",
+    "commit": "8095782bddbb9e9a74a4b5aaf9b9aef82c743ebb",
+    "source_imported": false
+  },
+  "components": [
+    {
+      "target": "cas-init-overlay",
+      "files": ["runtime/cas/init-overlay.json", "runtime/cas/first-stage-mounts.sh"],
+      "source": "cas v214 IME early-boot configuration and v117 first-stage mount sequence",
+      "selection": "Keep the observed IME directory command and ordinary mounts; no complete candidate configuration or donor ACLs are bundled.",
+      "checks": ["synthetic input receives the selected IME mkdir", "v214 JSON settings remain unchanged on a second application", "mount fragment parses as POSIX shell"],
+      "published_tree_device_verified": false
+    },
+    {
+      "target": "wlan-runtime",
+      "files": ["compat/wlan/cas_wlan_start.c", "profiles/cas-wlan.example.json"],
+      "source": "cas_wlan_start_v175.c and project v175 native build inputs",
+      "selection": "Keep real startup, integrity and once-only checks; supply the target's expected digests and paths through a local profile. Do not include the original firmware or device-instance identifiers.",
+      "checks": ["local OHOS native sysroot and 15.0.4 compiler resources", "static AArch64 ELF produced with a synthetic profile", "result not executed on a device"],
+      "published_tree_device_verified": false
+    },
+    {
+      "target": "mtp-host",
+      "files": ["adaptation/mtp/mtp_char_contract.cpp", "adaptation/mtp/mtp_char_contract.h", "adaptation/mtp/mtp_char_contract_tests.cpp"],
+      "source": "existing cas MTP core and host tests",
+      "selection": "Reuse the published host build sources without importing the HDI adapter.",
+      "host_tests": {"passed": 22, "total": 22, "device_access": false},
+      "published_tree_device_verified": false
+    }
+  ],
+  "complete_boot_reproduced": false,
+  "contains_firmware_or_images": false
+}

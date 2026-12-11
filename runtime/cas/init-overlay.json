@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "device": "cas",
+  "selection": "v214 input-method directory preparation",
+  "archive_path": "hmos/overrides/init.cfg",
+  "job_name": "early-boot",
+  "mkdir_path": "/data/service/el1/public/imf",
+  "mkdir_command": "mkdir /data/service/el1/public/imf 0711 inputmethod inputmethod",
+  "service_name": "inputmethod_service",
+  "service_path": ["/system/bin/sa_main", "/system/profile/inputmethod_service.json"],
+  "service_user": "inputmethod"
+}
