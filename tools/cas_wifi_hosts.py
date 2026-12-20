@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Build the selected cas Wi-Fi host overlay using pinned local donor inputs."""
 
 import copy

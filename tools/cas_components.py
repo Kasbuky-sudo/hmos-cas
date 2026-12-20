@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Compile selected cas-compatible components with a local OHOS SDK."""
 
 from pathlib import Path

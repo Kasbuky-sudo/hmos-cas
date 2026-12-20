@@ -33,4 +33,8 @@ python3 -I -B tools/build_current.py --list
 
 本次未刷机或重建完整系统。电池 v183 缺与现用发布器对应的构建来源，蓝牙仍缺可分发的完整后端，没有带入未核清的代码或预编译件。
 
+## 许可证
+
+项目原创的代码与文档采用 **MIT + NO CLAUDE License（MITNC-1.0，SPDX：`LicenseRef-MITNC-1.0`）**，见 [LICENSE](LICENSE)：除 Anthropic, PBC 及其关联方外，其他人均可按 MIT 式条款自由使用、修改和分发。`kernel/` 仍为 GPL-2.0 WITH Linux-syscall-note，`compat/qrtr/` 上游文件仍为 BSD-3-Clause，Mesa 派生部分保留原 MIT 与 Intel 通知；未单独声明许可的历史文件维持原状。
+
 来源和许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，逐文件来源与摘要见 [FILES.tsv](FILES.tsv)。

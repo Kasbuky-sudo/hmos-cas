@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT */
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0 */
 #ifndef CAS_QRTR_OHOS_SOCKET_H
 #define CAS_QRTR_OHOS_SOCKET_H
 /* The SDK's Linux UAPI and libc headers both declare sockaddr_storage. */
