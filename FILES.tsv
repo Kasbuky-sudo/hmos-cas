@@ -1,31 +1,31 @@
 path	origin	license_marker_or_notice	sha256
-FILES.tsv	hmos-cas project exact file index	LicenseRef-MITNC-1.0	-
-LICENSE	hmos-cas project MITNC-1.0 license text	MITNC-1.0 license text	646665728de3460c749e1fef0a0db94acea97b092b573f8cda1ed607c1dad3ba
-README.md	hmos-cas project	LicenseRef-MITNC-1.0	a0db0b134fa7d1f5cb95f515150c34f6257cd750c4df8b14c0705944a322c914
-SOURCE-SELECTION.json	project selected runtime and build provenance	LicenseRef-MITNC-1.0	3cfe2cec951af0bffa6892824bb73537b090868b2a4e602ebcb7b2ace48cd219
-THIRD_PARTY_NOTICES.md	hmos-cas project	LicenseRef-MITNC-1.0	36f9d7b4c6d6ba666f0cedc47746fce8c9fcd198b2ff8080ae96b82640b0914e
-adaptation/README.md	hmos-cas project	LicenseRef-MITNC-1.0	79500c4659bc13e10bcf01c6b2b73bade50685b855c22eb3886c2a26ae7e4019
-adaptation/diagnostics/summarize_import_trace_v158.py	rewrite of stage4-case-repair/tools/summarize_import_trace_v158.py	LicenseRef-MITNC-1.0	940ebe0b5e03a2abcd6e3c090fb535da2f50a1b96e7111c8a667d281ec7cd0b5
-adaptation/diagnostics/summarize_resource_refs_v162.py	rewrite of stage4-case-repair/tools/summarize_resource_refs_v162.py	LicenseRef-MITNC-1.0	b5a83ab987cbcc07dd0e7068f1cd3f5c736097137f40ad5dd2021a0b0b603993
-adaptation/diagnostics/synthetic-trace.jsonl	hmos-cas project synthetic fixture	LicenseRef-MITNC-1.0	6523a20f21c28cd4f2577b89cb51bfaaadb838dc5f9ba9eb6085cac6e7527467
-adaptation/docs/input-method.md	hmos-cas project original repair notes only	LicenseRef-MITNC-1.0	6337e1a58fb04748cf99d874472b47687aeb71c203de76a71c102f14485c7db6
-adaptation/graphics/ohos-turnip.example.ini	hmos-cas project parameterized cross-file example	LicenseRef-MITNC-1.0	937733388b2467fb646fbc652be7802d33af5060dfbde5858a0bc78a673818d2
-adaptation/graphics/ohos-zink.example.ini	hmos-cas project parameterized cross-file example	LicenseRef-MITNC-1.0	35a81e5bea21952f2eaa0512dfd6515edf7a4190fe62bbccc45618f651682ad0
+FILES.tsv	hmos-cas project exact file index	LicenseRef-MITNC-1.1	-
+LICENSE	hmos-cas project MITNC-1.1 license text	MITNC-1.1 license text	b960e3f9f338af885244a4dd46a7c4d171bf1d374a0bf4b108cfbc9b610384ec
+README.md	hmos-cas project	LicenseRef-MITNC-1.1	f45d4f1076d7b7bb34e0954965fcc0d3c29ef75afdd414db0fa3b269563d3c5a
+SOURCE-SELECTION.json	project selected runtime and build provenance	LicenseRef-MITNC-1.1	3cfe2cec951af0bffa6892824bb73537b090868b2a4e602ebcb7b2ace48cd219
+THIRD_PARTY_NOTICES.md	hmos-cas project	LicenseRef-MITNC-1.1	b42af8f53e510a1bc1b5098ec9f3133499245d385286eb20a0dfd2a2262aa320
+adaptation/README.md	hmos-cas project	LicenseRef-MITNC-1.1	79500c4659bc13e10bcf01c6b2b73bade50685b855c22eb3886c2a26ae7e4019
+adaptation/diagnostics/summarize_import_trace_v158.py	rewrite of stage4-case-repair/tools/summarize_import_trace_v158.py	LicenseRef-MITNC-1.1	e18dae7671e1313d066577130752280433a5afc31ea3ae9afeb450ab5c6493eb
+adaptation/diagnostics/summarize_resource_refs_v162.py	rewrite of stage4-case-repair/tools/summarize_resource_refs_v162.py	LicenseRef-MITNC-1.1	6c881a4e19b8784131eb984b141d714c2c741f1521feb64ad447a3abe9fbb63c
+adaptation/diagnostics/synthetic-trace.jsonl	hmos-cas project synthetic fixture	LicenseRef-MITNC-1.1	6523a20f21c28cd4f2577b89cb51bfaaadb838dc5f9ba9eb6085cac6e7527467
+adaptation/docs/input-method.md	hmos-cas project original repair notes only	LicenseRef-MITNC-1.1	6337e1a58fb04748cf99d874472b47687aeb71c203de76a71c102f14485c7db6
+adaptation/graphics/ohos-turnip.example.ini	hmos-cas project parameterized cross-file example	LicenseRef-MITNC-1.1	55d1cfb8c8396cc8066303a3de0c5b992154a23dae8965948adb72e3f17b4285
+adaptation/graphics/ohos-zink.example.ini	hmos-cas project parameterized cross-file example	LicenseRef-MITNC-1.1	aa0509d3494dc017c6f365fd2e220d26493944066d677fcaf0d16216f9d58fb9
 adaptation/graphics/tu_ohos.cc	graphics-port/gpu-port plus pinned Mesa ea74a6339917390657db153cb9792f9ccac9f5ae	MIT; Intel Corporation sync notice preserved	cc8d8c00c548d857b553cbf23fb84c3eb4b4a1491abab4ccd71da7c77b149353
 adaptation/graphics/tu_ohos.h	graphics-port/gpu-port plus pinned Mesa ea74a6339917390657db153cb9792f9ccac9f5ae	MIT	d41f23062cc51765157d496147306f392334ddf61b63871b444aa191dfc944c1
 adaptation/mtp/mtp_char_contract.cpp	stage4-case-repair MTP character-device experiment	no separate source notice; see THIRD_PARTY_NOTICES.md	540fef6b7c70605183c5dac7b2deda921f1509fd56de4e030c0199602cfc95ea
 adaptation/mtp/mtp_char_contract.h	stage4-case-repair MTP character-device experiment	no separate source notice; see THIRD_PARTY_NOTICES.md	9ba3ea4b4f3a61a5bf2d22838f7478b4994e4c6f6e5254c327c40c9616213b9e
 adaptation/mtp/mtp_char_contract_tests.cpp	stage4-case-repair MTP character-device experiment	no separate source notice; see THIRD_PARTY_NOTICES.md	b17cb71f98ec0da63a891382a876843f6864b00b6ba7ecd261741e64904672ec
-adaptation/wifi/cas_wlan_start_v175.c	rewrite of stage4-case-repair/src/cas_wlan_start_v175.c core	LicenseRef-MITNC-1.0	668e136446cc58a1f1de82d39e340a42244525397480c523fe6cbbeb8a814ea1
-adaptation/wifi/cas_wlan_start_v175_host.c	rewrite of stage4-case-repair/tests/cas_wlan_start_v175_host.c with synthesized input	LicenseRef-MITNC-1.0	b812dd469480502190a377228b24182cc5d87a020406d0ab7e50bf4bc0c3afb3
-adaptation/wifi/wlan_start.h	hmos-cas project extracted Wi-Fi startup contract	LicenseRef-MITNC-1.0	f45c667aebb90563393941a8c455b3556d56a6c62fb8b09fa6ba475efc963f06
+adaptation/wifi/cas_wlan_start_v175.c	rewrite of stage4-case-repair/src/cas_wlan_start_v175.c core	LicenseRef-MITNC-1.1	3bb1fe70346ce260f972d1ba520a3955b5c2074e0396cc8619c6e5bb1bf44ff4
+adaptation/wifi/cas_wlan_start_v175_host.c	rewrite of stage4-case-repair/tests/cas_wlan_start_v175_host.c with synthesized input	LicenseRef-MITNC-1.1	4a323e41be2e9594b9ddac9a1ac849637edf80e8df486fe8e798b9aef6909a73
+adaptation/wifi/wlan_start.h	hmos-cas project extracted Wi-Fi startup contract	LicenseRef-MITNC-1.1	7e475038afb60dc9f59102fdcf246e60a55096243049cfa433231dde39ab2984
 compat/display/native_refresh_probe_cas.cpp	project cas native refresh probe, verified against earlier cross-build input	no separate source notice; see THIRD_PARTY_NOTICES.md	3e4a8a0e8d3d06f2ea0b4a68c9b9bdcd1dce91bf47a83e679f02f14becfbdd68
 compat/qrtr/LICENSE	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	upstream notices; see compat/qrtr/LICENSE	e04f492e71bc5cfe131942eb127c7906d2627831ab910bb894402b476b5d7488
 compat/qrtr/include/libqrtr.h	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	upstream notices; see compat/qrtr/LICENSE	32c6fd7e26eaa70086d4af6fa3011ec227e130659125f813ffc51ac833deca1f
 compat/qrtr/include/logging.h	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	upstream notices; see compat/qrtr/LICENSE	2d5be650fa9881bddfbaa9c116f4454f10921b9db28ec34ea52b44f4932ff274
 compat/qrtr/include/ns.h	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	upstream notices; see compat/qrtr/LICENSE	4c8045f90d3131bf21a78cce14f9cac21983bca7f31925b2640bdd8aee3712a7
 compat/qrtr/lib/logging.c	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	upstream notices; see compat/qrtr/LICENSE	a40eb62226579806fd258f0ecd454892f986877f6c3d9acf6ace5c1de5c4f005
-compat/qrtr/ohos_socket.h	project SDK socket header adapter	LicenseRef-MITNC-1.0	d341f3259b825fe935b3daa9befb03ac3521b4d75c6bd8a31d9945ed2c550e99
+compat/qrtr/ohos_socket.h	project SDK socket header adapter	LicenseRef-MITNC-1.1	0c64c2168498f76160732275329f4b510b220341e5f6572e488a7805de1af4d6
 compat/qrtr/src/addr.c	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	upstream notices; see compat/qrtr/LICENSE	919ce1b46c1d23038c9e3d1ecd048df9ba0606a5c8ed33d9f20c55492cd45a05
 compat/qrtr/src/addr.h	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	upstream notices; see compat/qrtr/LICENSE	8fe536515360b894074bb0177fbdcb9fd2f22a9cc6cc77e3feab46965ecfc3fc
 compat/qrtr/src/hash.c	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	upstream notices; see compat/qrtr/LICENSE	99dea2e40ce0f5c06e1a2c885c0d1708d6673c66a2ccdeb0e982a6f4f049e61e
@@ -39,7 +39,7 @@ compat/qrtr/src/util.h	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	u
 compat/qrtr/src/waiter.c	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	upstream notices; see compat/qrtr/LICENSE	d256081a8e0b787255429d147d57e4c434032e1c94e5ef0a4fd537907c10b41d
 compat/qrtr/src/waiter.h	linux-msm/qrtr b51ffaf22707b6000ecfb894c5b750f3bb7843b2	upstream notices; see compat/qrtr/LICENSE	80fb4fa47934caf609bcdef31161d827bf4bb4a03bf9344c150d2a6cb11d49e5
 compat/wlan/cas_wlan_start.c	project cas WLAN v175; profile-bound adaptation	no separate source notice; see THIRD_PARTY_NOTICES.md	2a068a9536a21d5d46e9d7da2db95f3804e7582a3242424ea20ea6121324b322
-docs/BUILDING.md	project component build documentation	LicenseRef-MITNC-1.0	637d08932c49e94c49e4d851d1f97b722e20ab48cb7988e7886855c97c41caa9
+docs/BUILDING.md	project component build documentation	LicenseRef-MITNC-1.1	637d08932c49e94c49e4d851d1f97b722e20ab48cb7988e7886855c97c41caa9
 kernel/.clang-format	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	GPL-2.0	4deddb4bd0a78fa5bc14c77f18708fa0aecc4de373dfccb3bddbe395f2349ea4
 kernel/.cocciconfig	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	no SPDX found; original file and upstream notices apply	dbd64d3f532b962d4681d79077cc186340f5f439de7f99c709b01892332af866
 kernel/.get_maintainer.ignore	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	no SPDX found; original file and upstream notices apply	96dd6dea164ed565ed47537f97d3751258c50b8537193e01d3b8c0f0143db26a
@@ -74882,18 +74882,18 @@ kernel/virt/kvm/vfio.h	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	GPL-2.
 kernel/virt/lib/Kconfig	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	no SPDX found; original file and upstream notices apply	64cb3420bffca281cb92aa0b08bb54c74687eeb4259c7d372fcc97c9bc4e0b14
 kernel/virt/lib/Makefile	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	no SPDX found; original file and upstream notices apply	64881c1809ddca66b696341ff1596e2cd2c60b4310ef4dc9942b7aee279838ab
 kernel/virt/lib/irqbypass.c	LineageOS 6b34d24765327d746074c8e53b5ad0d24a51acc7	GPL-family text; see original notice	5d4a873c008531d94236189ce06031241cffa0e77c3db9452a8eb1ce421d43c1
-output/host_tools.py	project passive capture and host backup/restore	LicenseRef-MITNC-1.0	21023785ff6d5c69d89cab70ea947d4cb9ed2054447e350876689dc22eee365a
-profiles/cas-boot.example.json	project local layout and input SHA-256 template	LicenseRef-MITNC-1.0	6cd8f5896f43f0c5e507d2a20f0d3d9ee50ed00eee22515b4da473d900316620
-profiles/cas-wifi-hosts.example.json	project local Wi-Fi input SHA-256 template	LicenseRef-MITNC-1.0	c5d468c30e8a46b55c3df02123c9d162601b8f27199a260805aa00dc3b26c4de
-profiles/cas-wlan.example.json	project blank WLAN profile template	LicenseRef-MITNC-1.0	0fd6633183b840c47ed480e7acaf36645e4854414b026c9a6d2403f14fbe624b
-repro/cas/README.md	project boot input notes	LicenseRef-MITNC-1.0	7e75824dbf453029bc4cec4c2db9caa2f15dfbced17596297d1507d1f5b800f4
-repro/cas/inputs.status.json	project boot reference metadata	LicenseRef-MITNC-1.0	6e24e47acc555ea3f66288f8c919f0c50c4254b46bb2224dd5713fe4e3025e46
-repro/cas/inspect_inputs.py	project read-only input inspector	LicenseRef-MITNC-1.0	03ca6e01db95a5916603b1205a81b869e32aa9d91dcf763ad9bf3d5af42c9e70
-repro/cas/test_inspect_inputs.py	project synthetic inspector tests	LicenseRef-MITNC-1.0	433d8bcae5fa06f7f94a64aa3d1dd821353583289eb7e8eac11ae5d863879b18
-runtime/cas/first-stage-mounts.sh	project v117 ordinary mounts adapted as a fragment	LicenseRef-MITNC-1.0	fdcc28eff5ade7e4fa63b2625a2f391d122d57539d4309dbcd408bf407c52dc4
-runtime/cas/init-overlay.json	project v214 IME startup command and service contract	LicenseRef-MITNC-1.0	10fdb92b7dcfe142aec363f7b636d6b361597a81ce6d3c72722b42dca0406a1a
-tools/build_current.py	project local cas component builder	LicenseRef-MITNC-1.0	40973b2d8e231c874b508719cbbcc8bffcefda93bef511fb01fec40936fb190d
-tools/cas_boot.py	project offline boot v2 builder	LicenseRef-MITNC-1.0	46adffbef9521fffabfc0bf710d0a616ff867db67ad5fc8fb7e340e05008ba11
-tools/cas_components.py	project native refresh-probe and QRTR build targets	LicenseRef-MITNC-1.0	f25c41464463d9a10a57b319193bf4d2bc1a002269a4e7015dbb2eabdd3b9af5
-tools/cas_wifi_hosts.py	project pinned Wi-Fi host configuration recipe	LicenseRef-MITNC-1.0	22c52c3108bf2956cd7279d600ad870b94563b20036268ccfbf6ba79094857ec
-tools/test_local_workflows.py	project synthetic offline workflow tests	LicenseRef-MITNC-1.0	ca80d07c29deae91de2d82c4081979000e040d068f93eab42c40083545002654
+output/host_tools.py	project passive capture and host backup/restore	LicenseRef-MITNC-1.1	d67fd904ff78b20e4194e453135e35d456974d2ed14a8956fe7a0e3c265c9fdc
+profiles/cas-boot.example.json	project local layout and input SHA-256 template	LicenseRef-MITNC-1.1	6cd8f5896f43f0c5e507d2a20f0d3d9ee50ed00eee22515b4da473d900316620
+profiles/cas-wifi-hosts.example.json	project local Wi-Fi input SHA-256 template	LicenseRef-MITNC-1.1	c5d468c30e8a46b55c3df02123c9d162601b8f27199a260805aa00dc3b26c4de
+profiles/cas-wlan.example.json	project blank WLAN profile template	LicenseRef-MITNC-1.1	0fd6633183b840c47ed480e7acaf36645e4854414b026c9a6d2403f14fbe624b
+repro/cas/README.md	project boot input notes	LicenseRef-MITNC-1.1	7e75824dbf453029bc4cec4c2db9caa2f15dfbced17596297d1507d1f5b800f4
+repro/cas/inputs.status.json	project boot reference metadata	LicenseRef-MITNC-1.1	6e24e47acc555ea3f66288f8c919f0c50c4254b46bb2224dd5713fe4e3025e46
+repro/cas/inspect_inputs.py	project read-only input inspector	LicenseRef-MITNC-1.1	a90373a1503c36125a7e5a4391934488ddc75819525e5aabfd4f1fb8dd82c56f
+repro/cas/test_inspect_inputs.py	project synthetic inspector tests	LicenseRef-MITNC-1.1	03db69b9d70b2df27d0b335d9e052f009942d3004d501b3b95d8258819c30837
+runtime/cas/first-stage-mounts.sh	project v117 ordinary mounts adapted as a fragment	LicenseRef-MITNC-1.1	b8501a4d39794b6303587bc547f669cc1f53d01b5cde55a891f153f7172ad896
+runtime/cas/init-overlay.json	project v214 IME startup command and service contract	LicenseRef-MITNC-1.1	10fdb92b7dcfe142aec363f7b636d6b361597a81ce6d3c72722b42dca0406a1a
+tools/build_current.py	project local cas component builder	LicenseRef-MITNC-1.1	458b15ccc70c9563605fcf2ad3bf8bf8c2d9065800878307de96d2ba7a125c3c
+tools/cas_boot.py	project offline boot v2 builder	LicenseRef-MITNC-1.1	cd20f2b06e38ce96f9d16382f34af121399eca3d409d5f47fd5fe09168746d1b
+tools/cas_components.py	project native refresh-probe and QRTR build targets	LicenseRef-MITNC-1.1	496aa409783fcd9adb7a35a7a51d4ba04a0c6bcf1754b79c7eb479d670058a9d
+tools/cas_wifi_hosts.py	project pinned Wi-Fi host configuration recipe	LicenseRef-MITNC-1.1	f6acd7261f80dc27cc00e0247d07176809543c79cf776f3ce8102a4e46113f9e
+tools/test_local_workflows.py	project synthetic offline workflow tests	LicenseRef-MITNC-1.1	28d9a64a0ff5eb1d536a614c56bb4ea8864f0a95319807097174951832809105

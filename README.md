@@ -35,6 +35,6 @@ python3 -I -B tools/build_current.py --list
 
 ## 许可证
 
-项目原创的代码与文档采用 **MIT + NO CLAUDE License（MITNC-1.0，SPDX：`LicenseRef-MITNC-1.0`）**，见 [LICENSE](LICENSE)：除 Anthropic, PBC 及其关联方外，其他人均可按 MIT 式条款自由使用、修改和分发。`kernel/` 仍为 GPL-2.0 WITH Linux-syscall-note，`compat/qrtr/` 上游文件仍为 BSD-3-Clause，Mesa 派生部分保留原 MIT 与 Intel 通知；未单独声明许可的历史文件维持原状。
+项目原创的代码与文档采用 **MIT + No Capture License（MITNC-1.1，SPDX：`LicenseRef-MITNC-1.1`）**，见 [LICENSE](LICENSE)：MIT 式使用、修改、分发权利授予所有非 Excluded Party（排除在公开作品上训练通用模型、同时对公众限制研究能力或 VIP 封闭提供前沿能力的 AI 实验室及其关联方）；被排除方停止相关行为满 30 天后权利自动恢复，商业使用、fork 和转售对未被排除者完全自由。`kernel/` 仍为 GPL-2.0 WITH Linux-syscall-note，`compat/qrtr/` 上游文件仍为 BSD-3-Clause，Mesa 派生部分保留原 MIT 与 Intel 通知；未单独声明许可的历史文件维持原状。早于本次更新的版本（commit `5fd2788` 及之前）按 MITNC-1.0 发布，已发布的副本仍适用 MITNC-1.0。
 
 来源和许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，逐文件来源与摘要见 [FILES.tsv](FILES.tsv)。
